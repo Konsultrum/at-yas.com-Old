@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<!--
+bigframeheight: the top big frame's height
+bigframewidth: the top big frame's width
+noofcolumn: number of columns for the thumbnails
+noofrow: number of row for the thumbnails
+thumbxs: x coordinate of thumbnails matrix(topleft)
+thumbys: y coordinate of thumbnails matrix(topleft)
+thumbwidth: a single thumbnail holder's width
+thumbwidth: a single thumbnail holder's height
+albumnamesxs: x coordinate of albumnames' list
+albumnamesys: y coordinate of albumnames' list
+albumnamescolor: Color code for albumnames' texts
+-->
+
+<photoalbum>
+	<parameters bigframeheight = "370" bigframewidth = "600" noofcolumn="8" noofrow="1" thumbxs="55" thumbys="345" thumbwidth="50" thumbheight="50" albumnamesxs="500" albumnamesys="10" albumnamescolor="0x999999"/>
+	<album albumname="Belts">
+		<images>
+			<image imagename="b1.jpg" infotext=""/>
+			<image imagename="b2.jpg" infotext=""/>
+			<image imagename="b3.jpg" infotext=""/>
+			<image imagename="b4.jpg" infotext=""/>
+			<image imagename="b5.jpg" infotext=""/>
+			<image imagename="b6.jpg" infotext=""/>
+		</images>
+	</album>
+
+	<album albumname="Ties">
+		<images>
+			<image imagename="t1.jpg" infotext=""/>
+			<image imagename="t2.jpg" infotext=""/>
+			<image imagename="t2.jpg" infotext=""/>
+
+		</images>
+	</album>
+
+</photoalbum>

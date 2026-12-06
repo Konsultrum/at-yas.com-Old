@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<!--
+bigframeheight: the top big frame's height
+bigframewidth: the top big frame's width
+noofcolumn: number of columns for the thumbnails
+noofrow: number of row for the thumbnails
+thumbxs: x coordinate of thumbnails matrix(topleft)
+thumbys: y coordinate of thumbnails matrix(topleft)
+thumbwidth: a single thumbnail holder's width
+thumbwidth: a single thumbnail holder's height
+albumnamesxs: x coordinate of albumnames' list
+albumnamesys: y coordinate of albumnames' list
+albumnamescolor: Color code for albumnames' texts
+-->
+
+<photoalbum>
+	<parameters bigframeheight = "300" bigframewidth = "270" noofcolumn="8" noofrow="1" thumbxs="55" thumbys="345" thumbwidth="50" thumbheight="50" albumnamesxs="500" albumnamesys="10" albumnamescolor="0x999999"/>
+	<album albumname="Belts" newsinfo="Hellaaaasdfffffffffffffffffffffffffffffffaaaaaaaaaaaaaaaaaaas s dadfsdf sfad fad
+ fasdf asf  sf s fsda fa fasfsaffjsfk asf fsaf sa fsaf asf sfs f f sfa sfsa fas fsaf  as  f a fa f  a f f asf sa f  s f a f
+ s f  f f  fa g fds  hjkjhjksdfdsa fsdafsdf asdfa sfas fsad fsafasfasd fsaf afaf 
+asfs f fasf">
+		<images>
+			<image imagename="b1.jpg" infotext=""/>
+			<image imagename="b2.jpg" infotext="This is an Image2"/>
+			<image imagename="b3.jpg" infotext="This is an Image3"/>
+			<image imagename="b4.jpg" infotext="This is an Image4"/>
+			<image imagename="b5.jpg" infotext="This is an Image5"/>
+			<image imagename="b6.jpg" infotext="This is an Image6"/>
+		</images>
+	</album>
+
+	<album albumname="Ties" newsinfo="Sarmad">
+		<images>
+			<image imagename="t1.jpg" infotext="This is an Image1"/>
+			<image imagename="t2.jpg" infotext="This is an Image2"/>
+		</images>
+	</album>
+	<album albumname="Grand Opening" newsinfo="Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad ">
+		<images>
+		</images>
+	</album>
+<album albumname="Scrap Book" newsinfo="Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad Sarmad ">
+		<images>
+		</images>
+	</album>
+</photoalbum>
